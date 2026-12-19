@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ure"]={"ures":[1029908]};

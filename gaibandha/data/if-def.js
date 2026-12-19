@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:def"]={"defat":[1830827],"defaj":[1949683,4436]};

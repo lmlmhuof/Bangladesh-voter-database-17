@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ltu"]={"ltun":[960594,806]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:giy"]={"giyanoda":[6911,406500,9188,294055,192709,472916,167,167492,2,5],"giyas":[82013,253804,730055],"giya":[271482,1177043],"giyasun":[339767,6],"giyasunesa":[344007],"giyasomin":[692957],"giyati":[752407],"giyan":[990583,580235],"giyasomoni":[1216554],"giyana":[1250455],"giyani":[1260469],"giyari":[1310095],"giyanda":[1507501]};

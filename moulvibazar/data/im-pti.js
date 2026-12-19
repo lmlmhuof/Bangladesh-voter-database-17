@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pti"]={"pti":[490131,7,1338,1077107,126],"pting":[1568935]};

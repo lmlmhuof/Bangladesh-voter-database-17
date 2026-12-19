@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sig"]={"sigodar":[106822],"sigobin":[314913,224,218,89709,702735],"sigoni":[448990],"sigaman":[759600],"sigandar":[851826],"sigorat":[1260810],"sigidi":[1449469],"sigrison":[1472042]};

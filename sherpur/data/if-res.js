@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:res"]={"res":[198939,668422,932],"resa":[198963],"resad":[219844],"resor":[260547],"resotulah":[541503],"resot":[600337,374366,6265,712],"resomot":[606877],"resak":[728355,1347],"resadul":[758586],"resedr":[933507],"resbor":[937273,131383,65063],"resendr":[966973],"resod":[1065476]};

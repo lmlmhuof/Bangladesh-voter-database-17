@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eiu"]={"eiuem":[17246,8,402271],"eiusan":[538498]};

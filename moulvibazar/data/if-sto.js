@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sto"]={"stonoli":[351930,874008],"ston":[491539,38,1077250,33],"stokl":[705401,1],"stolng":[1190366],"stobimol":[1518206],"stong":[1568554]};

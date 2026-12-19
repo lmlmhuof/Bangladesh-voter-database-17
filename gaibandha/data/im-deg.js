@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:deg"]={"degja":[1208709]};

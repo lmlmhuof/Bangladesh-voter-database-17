@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edr"]={"edres":[507833,138],"edris":[828474]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:smp"]={"smpalal":[1351920],"smpa":[1352948]};

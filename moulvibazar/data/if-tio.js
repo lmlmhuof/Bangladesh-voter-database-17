@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tio"]={"tiob":[39720,29652,59765,27023,252415,55334],"tioyari":[1533024]};

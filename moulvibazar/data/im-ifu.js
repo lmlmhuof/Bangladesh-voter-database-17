@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ifu"]={"ifut":[689854,1]};

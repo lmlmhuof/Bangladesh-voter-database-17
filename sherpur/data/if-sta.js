@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sta"]={"staroson":[866741,442,298993,161],"star":[1166492]};

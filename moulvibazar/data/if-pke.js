@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pke"]={"pkenoten":[51715,101],"pkerongu":[79590],"pkenoteng":[507755,13677],"pkenetng":[509115],"pken":[1568588,171]};

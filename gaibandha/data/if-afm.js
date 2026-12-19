@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:afm"]={"afm":[991300,512997,162598,250037]};

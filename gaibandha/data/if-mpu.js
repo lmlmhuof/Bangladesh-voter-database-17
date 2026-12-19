@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:mpu"]={"mpul":[2009885]};

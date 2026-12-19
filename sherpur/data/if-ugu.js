@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ugu"]={"ugur":[443653,386308,52021,220,22,15]};

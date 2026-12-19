@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tet"]={"teto":[228950],"tetu":[669349],"tetaru":[1008617],"teta":[2024024],"tethotulja":[2106060]};

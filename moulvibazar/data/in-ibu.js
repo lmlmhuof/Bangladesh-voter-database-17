@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ibu"]={"ibun":[193999],"ibungton":[306200,33,860899],"ibungngo":[306231],"ibu":[943077,353148,29313,5543,269000],"ibungtol":[1150783],"ibungmasa":[1163850],"ibungtombi":[1164736,7362],"ibung":[1165431],"ibungar":[1167268],"ibungal":[1170950,1462],"ibungoton":[1209633,171925]};

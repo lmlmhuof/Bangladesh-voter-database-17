@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oto"]={"otona":[48636],"otoriya":[217897],"otoyari":[310274,910227],"otonti":[322260],"otorunonesa":[497242],"otobi":[660620],"otosi":[716730,176857,315,110718,77730,518,158,432056,76969],"otorojan":[740388],"otobun":[1064311],"otombi":[1247758],"otorunesa":[1582613]};

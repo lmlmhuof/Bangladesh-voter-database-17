@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:imp"]={"impa":[26811,331462,470509,468071,397365],"impahan":[1713425]};

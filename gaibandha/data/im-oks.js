@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oks"]={"oksoyobala":[34838],"oksom":[296147],"oksor":[537153,30257,278,121,1530],"oksoy":[618835,1015537],"oksa":[955549],"oksoni":[1052268,756048],"oks":[1098150,7],"oksobala":[1098316]};

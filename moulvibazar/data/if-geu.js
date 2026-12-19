@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:geu"]={"geus":[640223,192],"geuriya":[1351767]};

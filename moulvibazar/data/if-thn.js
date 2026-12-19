@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:thn"]={"thngla":[20803,331172],"thngper":[490603,699845],"thnglang":[507905],"thnglel":[1246929]};

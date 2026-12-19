@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rdr"]={"rdriga":[1131059]};

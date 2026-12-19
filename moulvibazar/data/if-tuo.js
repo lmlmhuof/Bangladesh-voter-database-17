@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tuo"]={"tuoyahid":[215660,1203466],"tuoyakul":[437400,176602,42,11725,186,508793],"tuo":[490863,18118],"tuoyab":[1135044,79]};

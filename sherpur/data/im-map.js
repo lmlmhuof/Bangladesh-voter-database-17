@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:map"]={"mapuja":[371224,471714],"mapiya":[516777]};

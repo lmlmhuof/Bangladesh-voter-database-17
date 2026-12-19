@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lao"]={"lao":[51556,439446],"laoyasora":[507905],"laos":[1383714,120],"laotalang":[1568273]};

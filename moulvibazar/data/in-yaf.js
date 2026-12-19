@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yaf"]={"yafobi":[1151003]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kei"]={"keisa":[244812,192410],"keita":[531026,24221],"keisola":[609516],"keibar":[1231538]};

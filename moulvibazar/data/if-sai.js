@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sai"]={"said":[926323,443336]};

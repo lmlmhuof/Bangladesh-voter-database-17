@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:plu"]={"plu":[507950,48,1060592,262]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rig"]={"rigomun":[47687,78,559602,17,9,3,2,9,8,6,2,10,33,76],"rigen":[169473,339065],"rigodhar":[188515],"rigomon":[221518,385856],"rigiyason":[1257801],"rigon":[1447188],"riga":[1472004]};

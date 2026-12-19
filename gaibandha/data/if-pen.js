@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pen"]={"penodaru":[16433],"penoju":[126534,5452],"pendola":[132426],"penes":[156860,1789493,217919],"penaj":[205201],"pengku":[483410,512804],"pendr":[592029],"pentu":[627635],"penodas":[903113],"penda":[1325904],"penuar":[1471576],"pen":[1493274,253770],"penoli":[1658297],"penu":[1848788,3823,235053],"peneka":[1947393]};

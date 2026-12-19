@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:urs"]={"ursa":[252046,59373,1099273]};

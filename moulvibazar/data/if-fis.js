@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fis"]={"fison":[492192,1092541],"fisun":[1104805]};

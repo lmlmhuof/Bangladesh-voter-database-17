@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ude"]={"ude":[1861062,6]};

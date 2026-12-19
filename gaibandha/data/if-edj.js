@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edj"]={"edja":[1805762]};

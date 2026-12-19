@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ste"]={"stekan":[80018],"stefan":[218811,272262,226,114,53,34,1,4,21,116836,912162],"stel":[490103],"stepen":[491092],"step":[491308],"stepan":[521618],"stefen":[1163106],"steling":[1396827],"stenoli":[1627553]};

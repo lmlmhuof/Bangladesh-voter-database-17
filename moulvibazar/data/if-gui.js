@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gui"]={"guiya":[1214637,16,320682,1935],"guiyaram":[1536825]};

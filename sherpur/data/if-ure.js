@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ure"]={"urej":[895204],"uref":[1155294,7560],"uresek":[1179498]};

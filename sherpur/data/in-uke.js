@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uke"]={"ukeya":[341048],"ukeja":[1105114,110225,7282]};

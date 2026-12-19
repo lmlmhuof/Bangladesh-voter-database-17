@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iut"]={"iut":[490711,21532],"iuti":[742070]};

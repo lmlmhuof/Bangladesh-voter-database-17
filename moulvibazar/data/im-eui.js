@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:eui"]={"eui":[1260443,307126]};

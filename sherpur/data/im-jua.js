@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jua"]={"juaton":[153296,2]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sgu"]={"sgun":[49320,1299052,98905]};

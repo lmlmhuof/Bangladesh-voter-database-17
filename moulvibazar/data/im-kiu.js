@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kiu"]={"kiuba":[188346],"kiuda":[188360,5,106,13],"kiu":[221416,86792],"kiut":[222822],"kiuli":[1351822]};

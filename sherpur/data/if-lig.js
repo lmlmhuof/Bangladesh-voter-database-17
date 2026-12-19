@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lig"]={"lig":[92862,359828,131953]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:uas"]={"uas":[585019,72],"uasit":[1166535]};

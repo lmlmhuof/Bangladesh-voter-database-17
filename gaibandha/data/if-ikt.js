@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ikt"]={"iktar":[1570473,93837],"iktiyar":[1605775]};

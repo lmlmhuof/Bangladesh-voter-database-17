@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kso"]={"ksoma":[488682,848085,68103],"ksona":[566381,211190,952272],"ksonjona":[1230900],"ksoni":[1517571],"ksonika":[1717218]};

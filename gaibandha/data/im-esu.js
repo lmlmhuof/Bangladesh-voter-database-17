@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:esu"]={"esuban":[372014,1801726],"esuran":[527085],"esumobi":[897193,475647],"esur":[1334286],"esunobi":[1953479]};

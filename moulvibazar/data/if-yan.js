@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:yan"]={"yangti":[85446,1140514,22],"yangyung":[491414,3,92]};

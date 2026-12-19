@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:apn"]={"apn":[42498],"apnama":[1349773]};

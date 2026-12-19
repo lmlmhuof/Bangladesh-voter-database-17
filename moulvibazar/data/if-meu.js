@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:meu"]={"meu":[468175,1058139],"meudolang":[507855]};

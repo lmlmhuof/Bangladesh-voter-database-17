@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edi"]={"ediul":[490999],"ediyam":[507740,5,1061030],"edi":[507896,347079],"edison":[512400,69]};

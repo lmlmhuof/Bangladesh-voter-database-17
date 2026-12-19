@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:adr"]={"adrodhor":[580504],"adris":[1237808,711145]};

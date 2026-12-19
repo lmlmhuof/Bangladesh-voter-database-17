@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:hok"]={"hokotuljah":[21705],"hokotulah":[36261,376],"hokotula":[38003],"hokobel":[109580,20671],"hokikot":[112335],"hokojan":[150637],"hokamin":[225165],"hokoj":[234318],"hokoles":[313046],"hokobor":[370616,202171],"hokmanik":[529411],"hokidul":[552967],"hokom":[618856],"hokong":[739500],"hokim":[794407,87807]};

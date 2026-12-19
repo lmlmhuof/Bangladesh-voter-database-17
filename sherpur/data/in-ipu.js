@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ipu"]={"ipul":[112941,69807],"ipurani":[143046],"ipu":[201686]};

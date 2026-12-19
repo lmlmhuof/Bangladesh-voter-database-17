@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osr"]={"osritonal":[1102680]};

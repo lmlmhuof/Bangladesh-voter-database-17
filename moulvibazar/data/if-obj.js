@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:obj"]={"objay":[1519115]};

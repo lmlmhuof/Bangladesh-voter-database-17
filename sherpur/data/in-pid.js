@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pid"]={"pidalis":[794630,90445],"pidini":[1166201],"piduli":[1166273]};

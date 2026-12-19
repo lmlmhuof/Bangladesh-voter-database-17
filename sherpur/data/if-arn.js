@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:arn"]={"arng":[753506,114573],"arnason":[973819]};

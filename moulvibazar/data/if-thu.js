@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:thu"]={"thuroku":[47498],"thunu":[219498,68672,953206,230175,84355],"thuroba":[305909],"thuroka":[308969],"thudu":[309117],"thutonu":[1235612],"thutha":[1454584,33],"thutu":[1509516],"thuta":[1513439,14018],"thukonti":[1521961],"thuyng":[1567735],"thuoyel":[1567858,38218],"thujoyel":[1568585],"thuku":[1604287],"thuyel":[1606043]};

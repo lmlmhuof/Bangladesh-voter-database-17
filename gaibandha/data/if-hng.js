@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:hng"]={"hngsaram":[243305,323988],"hngs":[507721,58629,826848,100156],"hngsoram":[566368,57,1052440],"hngsa":[1618855],"hngma":[1634522],"hngraj":[2031329]};

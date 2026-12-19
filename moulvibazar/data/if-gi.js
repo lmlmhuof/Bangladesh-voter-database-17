@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gi"]={"gi":[297854,1223242]};

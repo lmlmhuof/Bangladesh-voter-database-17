@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gey"]={"geyas":[627207,26098]};

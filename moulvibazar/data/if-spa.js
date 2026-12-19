@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:spa"]={"spa":[189546]};

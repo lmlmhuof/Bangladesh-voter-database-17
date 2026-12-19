@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:lar"]={"larki":[80670],"laroju":[159140],"lara":[367621,372609],"lari":[646969],"larjina":[905908],"larjufa":[1113987],"laromin":[1162671]};

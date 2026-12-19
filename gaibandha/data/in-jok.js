@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jok"]={"jokiya":[85742],"joku":[452954],"jokirul":[1094417,2961,178807,592289],"joki":[1673300],"jokiran":[1695848]};

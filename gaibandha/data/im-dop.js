@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dop"]={"dopotori":[39348],"dopiya":[72762],"dopiron":[223266],"dopoti":[301609],"dopi":[532724,19704,8,2,2,51],"dopiran":[549347,2216,4],"dopironesa":[646230],"dopodi":[1090516,454,64],"doptoron":[1461155,2],"dopotaron":[1584149],"dopali":[1811952],"dopani":[1830607],"dope":[1916173]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rku"]={"rkumod":[927777],"rkumi":[1008281,81033,1,415635]};

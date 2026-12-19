@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rig"]={"rigomon":[221518,385856],"rigomun":[607384,9,3,2,9,8,6,2,10,33,76],"rigiyason":[1257801]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pih"]={"pihari":[446986,60,968184]};

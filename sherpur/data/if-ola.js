@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ola"]={"ola":[57948,978010],"olah":[672604,352567],"olang":[928935]};

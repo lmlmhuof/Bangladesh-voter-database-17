@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bnt"]={"bntasarj":[744455,1173],"bnt":[1946440]};

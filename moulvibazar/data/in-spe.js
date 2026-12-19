@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:spe"]={"spesiyal":[507974],"spelingson":[521223],"spengli":[1568417]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:num"]={"numokuri":[286822],"numoni":[1123797],"numiron":[1289962],"numuti":[1438321]};

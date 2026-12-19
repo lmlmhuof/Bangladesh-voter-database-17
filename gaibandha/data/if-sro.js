@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sro"]={"srokoru":[135545],"srotiya":[142615],"srot":[346471,34,1440067,146],"sroti":[744527],"sronil":[906770],"srodi":[1073380],"srotis":[1688578],"sronath":[1882608],"sros":[2163580]};

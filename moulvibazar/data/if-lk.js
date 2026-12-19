@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lk"]={"lk":[606150]};

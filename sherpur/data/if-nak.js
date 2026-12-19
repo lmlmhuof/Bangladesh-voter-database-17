@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nak"]={"nak":[147678,230344,343513,28],"naku":[167740,483388,117999],"nakosab":[241945],"nako":[253441],"naka":[404001],"nakosedi":[609429],"nakuram":[770583,118],"nakuya":[770623],"nakobor":[1060983],"nakib":[1196006]};

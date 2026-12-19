@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:hib"]={"hibibun":[1124015],"hibojun":[1152377,74440,4860,185611,196060],"hibun":[1565546]};

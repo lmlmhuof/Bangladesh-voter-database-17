@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kla"]={"klara":[385639,29749,349379,421,54,104042],"klajing":[932057]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nte"]={"nteni":[765225,158619],"ntening":[1141481,1529,201]};

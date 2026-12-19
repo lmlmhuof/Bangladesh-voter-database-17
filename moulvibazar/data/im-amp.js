@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:amp"]={"ampama":[509426],"ampal":[1197787,30625,399058],"ampana":[1218643]};

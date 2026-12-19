@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:alp"]={"alpe":[293750],"alpona":[1098501,255166]};

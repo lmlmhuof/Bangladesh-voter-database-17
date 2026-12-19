@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pnd"]={"pndoyeng":[85448]};

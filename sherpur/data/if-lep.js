@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lep"]={"lepal":[345354,245,27,59,2],"lepala":[821595],"lependr":[1162835]};

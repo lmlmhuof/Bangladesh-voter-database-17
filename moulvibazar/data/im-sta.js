@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sta"]={"starode":[218231,302761,387,1],"stanot":[352157],"stabani":[353711],"star":[507950,48,13193,105,641583,406127]};

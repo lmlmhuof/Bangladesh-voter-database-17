@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:lem"]={"lembu":[74818,148758,1257663],"lemu":[226985],"lemobur":[461571],"lemon":[665497,70503],"leman":[1087940],"lemosan":[1251790],"lembuya":[1469787,13089,54391],"lemobuya":[1482312,2,53535],"lemison":[1518782,399,347],"lembor":[1583155],"lemet":[1606033]};

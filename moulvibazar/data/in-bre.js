@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bre"]={"brening":[19914],"bredi":[51668],"bret":[188408],"breni":[352074],"bremon":[352080,873905],"bretoli":[352180,1604,137105,30706],"brenoli":[491368,722832,353955],"breye":[508953],"bregomjan":[518594],"brenothi":[521081],"brenoti":[1190364],"brejin":[1469359],"brenofil":[1519104],"brenolo":[1568707]};

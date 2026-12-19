@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aun"]={"aun":[22922,473419,107056],"aunula":[968387],"aunus":[1436051]};

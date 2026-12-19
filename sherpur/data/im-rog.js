@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:rog"]={"rogina":[187391,141,394],"rogom":[1169407]};

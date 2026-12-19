@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dat"]={"dathoroka":[103955],"datu":[309124],"datindr":[800406],"dati":[847436],"dat":[1309957,108814,86831],"datoji":[1439864]};

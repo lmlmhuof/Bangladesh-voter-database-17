@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pja"]={"pjanoseni":[688689],"pjatani":[761843],"pjato":[1417752,314810],"pjan":[1429596],"pjat":[1744895],"pjamodini":[1802664],"pjanoguni":[2144257]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nuf"]={"nufur":[706734,33602,317543,1418,189466],"nufel":[1967320]};

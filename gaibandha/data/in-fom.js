@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fom"]={"fomiron":[229710,40245,33307,9541,421043],"fomer":[741262],"fom":[791608],"fomo":[1119415],"fomijan":[1405074,325330],"fomina":[1636074]};

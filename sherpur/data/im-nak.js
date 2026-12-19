@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:nak"]={"naki":[143784],"nakar":[283422,88],"nakosam":[690562],"naker":[960041],"nakoful":[1084017],"nakatun":[1140144]};

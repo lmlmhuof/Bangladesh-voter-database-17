@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:odr"]={"odrika":[189550],"odri":[192233,200],"odrija":[198602],"odrita":[984872],"odrisa":[992703],"odrisja":[1492627]};

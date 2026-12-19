@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:het"]={"hetomot":[38822],"hetol":[160043],"hetu":[249112,231211],"het":[249297,1197],"heta":[1222575]};

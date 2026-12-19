@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fng"]={"fngpora":[353757],"fngsngnga":[509143]};

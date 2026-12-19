@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:usp"]={"usporani":[1172441]};

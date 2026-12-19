@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:urp"]={"urpul":[1501114]};

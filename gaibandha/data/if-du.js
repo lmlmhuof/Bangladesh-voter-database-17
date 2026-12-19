@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:du"]={"du":[22157,472699,1384400]};

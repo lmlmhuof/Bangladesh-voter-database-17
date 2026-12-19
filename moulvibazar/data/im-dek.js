@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dek"]={"dekar":[85878,435216,4,45,12,704826,3,7,30],"dekas":[521157],"dek":[1144302],"dekoboborma":[1604077],"dekonath":[1611260]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:jtu"]={"jtun":[860872]};

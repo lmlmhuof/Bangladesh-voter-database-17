@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fog"]={"fogir":[286375,2,120218,35691,681701],"fogendr":[423366]};

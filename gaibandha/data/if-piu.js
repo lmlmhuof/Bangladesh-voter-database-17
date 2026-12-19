@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:piu"]={"piur":[670128],"piu":[997438],"pius":[1275709,526]};

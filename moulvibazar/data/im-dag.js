@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dag"]={"dag":[153713],"dagomotiya":[297198],"dagu":[823118],"dagiya":[1104677,146356,2505],"dagomaniya":[1253558],"dagoni":[1509571],"dagini":[1510017]};

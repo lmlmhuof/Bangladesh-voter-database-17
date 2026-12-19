@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:edu"]={"edu":[43987,1259302],"edumobi":[1373196]};

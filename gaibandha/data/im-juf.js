@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:juf"]={"jufura":[1004513],"jufirun":[1293983],"juforon":[1621728],"jufiya":[1826113],"jufa":[2087370]};

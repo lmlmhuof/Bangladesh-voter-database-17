@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:est"]={"estena":[66876],"estamul":[389917],"estefa":[517056,775501,14681],"estema":[696040,962032,417564],"estegofar":[1137088],"esteyara":[1231187,366,1003,76],"esta":[1234476],"estela":[1281218],"esterina":[1286587],"estani":[1370926],"estaj":[1486773,695328],"estab":[1954641]};

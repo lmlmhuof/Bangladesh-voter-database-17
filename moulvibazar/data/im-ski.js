@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ski"]={"skiyar":[220303],"skilosila":[1238953,2],"skil":[1238957,235,329398,170,102,12,104]};

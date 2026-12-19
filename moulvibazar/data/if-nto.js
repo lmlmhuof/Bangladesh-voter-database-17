@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nto"]={"ntobul":[490609,14],"ntor":[934511]};

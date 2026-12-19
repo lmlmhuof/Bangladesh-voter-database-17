@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:yan"]={"yangniyang":[21646],"yang":[491265,161,674266],"yangsat":[1567570]};

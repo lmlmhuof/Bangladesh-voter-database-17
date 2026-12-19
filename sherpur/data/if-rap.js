@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:rap"]={"rapel":[884627,258888,12],"rapendr":[1205077]};

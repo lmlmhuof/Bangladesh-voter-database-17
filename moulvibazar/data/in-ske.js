@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ske"]={"skemolang":[188490],"skem":[351990],"skemobok":[521519]};

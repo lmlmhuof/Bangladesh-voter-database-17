@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ote"]={"otendr":[483311,73125],"oteb":[650972]};

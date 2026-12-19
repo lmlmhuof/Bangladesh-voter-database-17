@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pud"]={"pudujon":[183211],"puduyard":[1190352],"pudon":[1395872,318,2,82264],"pudona":[1413754],"puduya":[1478603],"pudar":[1595248,28618]};

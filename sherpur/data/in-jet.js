@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:jet"]={"jetoni":[575471],"jetolima":[661436],"jetora":[684312],"jetria":[684556,106907,10073,2792,55168,3105],"jetokin":[684631],"jeti":[795753],"jetoli":[966063],"jetsnara":[1134515],"jetsna":[1134809]};

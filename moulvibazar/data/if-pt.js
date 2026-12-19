@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pt"]={"pt":[353754,872187,311447]};

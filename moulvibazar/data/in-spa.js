@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:spa"]={"sparoli":[353684],"sparoling":[1214208]};

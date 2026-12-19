@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ord"]={"ordit":[161806],"ordhendu":[713783],"ordh":[1517569],"ordhikari":[1704822]};

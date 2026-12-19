@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ngs"]={"ngser":[977715,51006]};

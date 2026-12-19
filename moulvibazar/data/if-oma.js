@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oma"]={"omaj":[22618,1441136,156,10],"omahali":[71261,1187822,165],"oman":[434100],"omasngkar":[637659],"omarah":[649848],"omalakar":[1186239],"omadi":[1470189]};

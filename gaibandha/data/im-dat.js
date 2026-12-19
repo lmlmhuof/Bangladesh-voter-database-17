@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:dat"]={"dat":[152367],"datsa":[445238],"datema":[1993807],"datima":[2181531]};

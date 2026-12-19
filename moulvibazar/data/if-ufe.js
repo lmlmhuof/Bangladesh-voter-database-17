@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufe"]={"ufendr":[254927,105577,1180900],"ufend":[279237],"ufest":[467152]};

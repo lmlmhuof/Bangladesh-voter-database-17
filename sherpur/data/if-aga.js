@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:aga"]={"agakan":[851394],"agar":[908317],"agamod":[1023392]};

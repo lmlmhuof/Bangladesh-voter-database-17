@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:alu"]={"alutun":[366098],"alu":[494517],"alun":[885728],"aluk":[982569],"alus":[1295659],"alulota":[1447933],"alufa":[1454383,5016,117863,3030,333],"alumoni":[1480788,43737],"alusa":[1583517]};

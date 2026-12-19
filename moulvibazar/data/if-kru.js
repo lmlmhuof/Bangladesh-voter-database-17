@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kru"]={"kru":[51676],"krusobel":[490180,13,669,78],"krusorel":[491378],"krus":[1591574]};

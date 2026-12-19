@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isk"]={"iskar":[20818],"iskendar":[194039,916,527109,367099,15041,792709],"iskenodar":[1007945],"iskor":[1431642,350861,1179,4298],"iskot":[1787937],"iskandar":[1899482]};

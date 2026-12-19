@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:isn"]={"isnab":[379497],"isnal":[1561450]};

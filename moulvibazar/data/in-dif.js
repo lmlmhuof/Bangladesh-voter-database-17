@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dif"]={"diforomi":[70760,109307],"difa":[113532,605042,122255,35820,1],"difens":[491464,671724],"difarent":[521553],"diful":[745110],"difolu":[858948],"difali":[1097297]};

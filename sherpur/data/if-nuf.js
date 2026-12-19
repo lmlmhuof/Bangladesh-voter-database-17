@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:nuf"]={"nufel":[82656,23877,16737,51,32],"nufer":[286420]};

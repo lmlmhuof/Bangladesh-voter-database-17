@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fui"]={"fuisal":[918837,62],"fuimodin":[1220577]};

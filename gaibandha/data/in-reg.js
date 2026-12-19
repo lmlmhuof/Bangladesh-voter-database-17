@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:reg"]={"regom":[562389,862929,211932,267840,64618],"regena":[1930605]};

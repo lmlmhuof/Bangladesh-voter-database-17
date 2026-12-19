@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kro"]={"krodhon":[50008],"krotoniya":[321476],"krorori":[484132],"krosobel":[490921],"krosoyel":[490947,2],"kron":[509001],"krori":[622962,58571,6,89,7,30,14,75,226277,13033,358,142,122,15450,5983,218224,455217],"kromar":[736367],"krotosing":[1190347],"krosoniya":[1518301],"krot":[1568519],"krosomot":[1630528]};

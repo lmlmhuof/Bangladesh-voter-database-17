@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fin"]={"finodin":[168644,5],"fin":[908682,165173,14692]};

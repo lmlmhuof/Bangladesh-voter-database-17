@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pen"]={"peni":[416622,254832,256697],"penohi":[553530],"penomoni":[683875,140],"penumoni":[684217],"penu":[719918,404028],"pen":[828743],"penoti":[925880],"penta":[932472]};

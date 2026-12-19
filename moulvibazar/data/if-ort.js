@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ort"]={"ortiki":[923101],"ortuj":[1082972,238,18116],"ortuja":[1116710],"ortogon":[1567110]};

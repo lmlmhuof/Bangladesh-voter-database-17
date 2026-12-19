@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dug"]={"dugatu":[132110,99739,99,80761,6564,1069669,403508],"dugatiya":[530973],"dugotiya":[530985],"duga":[583594,1196124,230285],"dugapod":[826831],"dugodhon":[894593,36,8510],"dugja":[1451517],"dugoru":[1453789,291365],"dugasoron":[1595476],"dugodis":[1675490],"dugat":[1792486],"dugata":[1831456]};

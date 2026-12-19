@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:ktb"]={"ktbng":[219614],"ktbanu":[390490,148621,117285,785843,179670],"ktborunesa":[681201],"ktban":[1183145]};

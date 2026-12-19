@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:str"]={"stri":[638379],"striprosad":[638412],"stram":[1349716,37,183275]};

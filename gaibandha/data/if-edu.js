@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edu"]={"edub":[435372],"edu":[801212],"edula":[1673671],"eduni":[1700689],"edur":[2031493]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:stl"]={"stlal":[417447,360615,65,179,4,492558,288,4540]};

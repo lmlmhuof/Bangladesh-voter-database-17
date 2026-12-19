@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pts"]={"ptsnem":[1225946,2,53],"ptsna":[1226035]};

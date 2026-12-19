@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:gan"]={"ganiul":[172526],"gandhi":[182558,924735,397833],"gandi":[186314,125774],"gandhari":[536509,966405,32103],"ganguli":[580766,690579],"gan":[946302],"ganguya":[1842847],"gangiya":[1849132]};

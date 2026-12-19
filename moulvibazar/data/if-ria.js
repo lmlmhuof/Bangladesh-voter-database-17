@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ria"]={"riakomun":[49375],"riali":[132056]};

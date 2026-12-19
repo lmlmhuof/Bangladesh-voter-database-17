@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pko"]={"pkoronu":[85447,2,21],"pkota":[490945,672113]};

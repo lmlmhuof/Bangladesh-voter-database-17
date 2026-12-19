@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ded"]={"dedonarayon":[511224],"ded":[1042321],"dedo":[1042838,39],"dedhar":[1214300],"dedobendr":[1263983],"dedion":[1392446]};

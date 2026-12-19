@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tou"]={"tourid":[598161,1561],"touris":[808020]};

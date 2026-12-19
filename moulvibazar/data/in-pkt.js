@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pkt"]={"pkta":[491045,378,7,1,13,39]};

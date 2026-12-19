@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:dah"]={"dahim":[64202],"dahirul":[120206],"dahon":[220577],"daharu":[452884],"dahun":[491172,30300],"dahul":[521707],"dahiya":[545535,1040365],"dahan":[654617]};

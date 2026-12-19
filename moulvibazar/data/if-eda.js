@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:eda"]={"edat":[407256,139987,362,8,1075428],"edaut":[1450771]};

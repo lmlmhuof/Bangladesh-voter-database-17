@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:fet"]={"fetahara":[44638],"fetu":[157696,1198525],"fetaj":[326507],"fetahar":[1195372],"fetsna":[1326477],"fetul":[1339329],"fetab":[1607206,87258],"fetoraj":[1619301,8592]};

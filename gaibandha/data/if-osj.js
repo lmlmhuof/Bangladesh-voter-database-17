@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:osj"]={"osjut":[302252,436],"osjoni":[630932,651592,2]};

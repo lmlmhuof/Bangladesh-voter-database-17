@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oas"]={"oasek":[1685413]};

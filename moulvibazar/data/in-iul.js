@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:iul"]={"iuli":[19901],"iulina":[21930],"iulin":[51495,439334],"iuliyam":[51574,1396931],"iuladur":[268444],"iulad":[795141],"iulibi":[1225999],"iulis":[1448921],"iuling":[1568713],"iuloson":[1602502]};

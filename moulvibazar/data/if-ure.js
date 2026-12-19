@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ure"]={"ureloson":[188450],"ures":[1008971,53,2,43,70378,389920],"urel":[1209972],"urep":[1450934]};

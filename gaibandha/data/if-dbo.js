@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dbo"]={"dboyorejaman":[719633,2],"dbodhiram":[1194268],"dbobir":[1808507]};

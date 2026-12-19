@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:fig"]={"figir":[309712,31532,46966,23532,28071,683435]};

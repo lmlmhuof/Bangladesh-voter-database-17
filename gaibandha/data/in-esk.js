@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:esk"]={"eskendar":[759689,54599],"eskim":[1668040]};

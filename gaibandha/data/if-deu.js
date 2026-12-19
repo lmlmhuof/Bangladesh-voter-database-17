@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:deu"]={"deuki":[182121,1004293,2,651757],"deu":[1045970],"deuyan":[1114631],"deuya":[2038823,2,199,577],"deuyaram":[2038827]};

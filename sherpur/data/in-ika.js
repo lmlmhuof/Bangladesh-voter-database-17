@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ika"]={"ikabal":[64896],"ika":[494866,538141],"ikab":[641934]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:itj"]={"itjadi":[954011,421058]};

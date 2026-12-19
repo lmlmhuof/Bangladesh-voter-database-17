@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ret"]={"retuya":[450256],"retina":[492696],"retu":[1076314,397527],"reti":[1348576],"retiya":[1534560]};

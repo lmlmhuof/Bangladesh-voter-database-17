@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jsi"]={"jsi":[1482782]};

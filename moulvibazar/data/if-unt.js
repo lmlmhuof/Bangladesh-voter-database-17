@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:unt"]={"untar":[411244,73884],"untaj":[1292610]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngp"]={"ngplo":[490699,128],"ngpolok":[1162875],"ngplu":[1568733,14,13,63],"ngplau":[1568768],"ngprut":[1568862,12],"ngplont":[1568978]};

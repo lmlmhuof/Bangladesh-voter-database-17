@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:jui"]={"juis":[523177],"jui":[592965],"juin":[858410],"juitulja":[1269047],"juirudi":[1839095]};

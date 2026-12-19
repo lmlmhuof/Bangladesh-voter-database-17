@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:dup"]={"dupur":[548390,198851,721],"dupiyajoman":[639624],"dupor":[1499764]};

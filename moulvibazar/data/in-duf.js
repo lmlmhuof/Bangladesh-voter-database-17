@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:duf"]={"dufula":[648680,519222]};

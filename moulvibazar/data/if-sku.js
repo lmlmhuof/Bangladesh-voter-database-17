@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sku"]={"skulomali":[239852],"sku":[490446,22,35474,1066122]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:aug"]={"augora":[487264]};

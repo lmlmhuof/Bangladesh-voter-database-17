@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uyo"]={"uyod":[840699,141213],"uyoful":[1460947]};

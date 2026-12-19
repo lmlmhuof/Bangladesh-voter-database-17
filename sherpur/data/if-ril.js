@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ril"]={"rilu":[460943,68,91],"rilip":[1166351,41],"rilif":[1166537]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pmi"]={"pmi":[101760,575959,373915,329608]};

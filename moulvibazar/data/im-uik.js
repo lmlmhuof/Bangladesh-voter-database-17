@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:uik"]={"uikodres":[85462,2,25,346,172],"uikorama":[1365118]};

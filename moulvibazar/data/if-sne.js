@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sne"]={"snem":[50890,703,35,302071,872242,341774,1036],"snehendu":[418956,221,1177161,408],"snehomoy":[924535,194361],"snehangsu":[928405,50],"sneholota":[1392917],"snehasis":[1580620]};

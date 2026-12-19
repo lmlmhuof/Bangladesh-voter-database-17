@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:upt"]={"upton":[1519014,239436]};

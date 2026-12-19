@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:stb"]={"stboma":[323072,42],"stbun":[1119318,144]};

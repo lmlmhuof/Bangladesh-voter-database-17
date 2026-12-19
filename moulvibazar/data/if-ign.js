@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ign"]={"igna":[1471712]};

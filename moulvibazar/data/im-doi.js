@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:doi"]={"doidun":[967137],"doita":[1471208,65365],"doimoti":[1534898,467,51,562,131,28]};

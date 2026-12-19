@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:str"]={"strira":[9258],"strimolet":[352174],"strina":[509073],"striti":[1038746],"stri":[1534384,66],"stre":[1567746]};

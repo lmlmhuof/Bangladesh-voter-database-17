@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:kja"]={"kja":[20097,111,714105,828876,775,36542],"kjan":[868679],"kjas":[1218528],"kjaborel":[1310901],"kjamp":[1480392]};

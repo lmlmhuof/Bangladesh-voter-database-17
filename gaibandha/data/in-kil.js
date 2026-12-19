@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kil"]={"kili":[46562,7672,2976,2863,716874],"kilikojan":[566327,1046702],"kilu":[1100799],"kilari":[1124198],"kilosani":[1601075],"kilina":[2154874],"kilon":[2157290]};

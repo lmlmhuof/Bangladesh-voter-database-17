@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:duo"]={"duoyalang":[1226018,2],"duoyalng":[1568576]};

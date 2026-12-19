@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:iku"]={"ikum":[105049],"ikuyab":[432483],"ikub":[860687,9400,806358],"iku":[1695520]};

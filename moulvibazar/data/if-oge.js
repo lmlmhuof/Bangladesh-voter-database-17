@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:oge"]={"ogendr":[490554,610,268083,324366],"ogen":[1481380,213,227]};

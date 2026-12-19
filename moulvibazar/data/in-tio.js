@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:tio"]={"tio":[71640],"tioyari":[405883,2],"tiobur":[1015815],"tiob":[1233578]};

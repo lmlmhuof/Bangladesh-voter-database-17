@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:sro"]={"sropujon":[239607,270461],"sroyohib":[254561],"sromik":[554605,53750],"srodr":[953980,101249],"srosi":[1094567],"srojonom":[1107473,2],"srodhona":[1253713],"sropal":[1255521],"srobalok":[1255551],"sroprosad":[1396251],"srosindr":[1424715],"srotri":[1509315],"sroholad":[1523515],"sropoti":[1538115],"sromohon":[1569263]};

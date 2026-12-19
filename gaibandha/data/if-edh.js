@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:edh"]={"edhar":[1711300]};

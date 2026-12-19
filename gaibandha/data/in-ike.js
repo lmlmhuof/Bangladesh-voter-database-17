@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ike"]={"iken":[289410,38],"ikem":[1968623]};

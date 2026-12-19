@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ger"]={"gerdus":[1050142],"gerindr":[1078726],"geriyem":[1162807],"gerint":[1181868],"gerori":[1253542,502],"gerab":[1456915],"geroyar":[1477030,20],"geroyan":[1477038],"gerasomi":[1530749],"geri":[1532064],"geris":[1609981]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ogr"]={"ogrim":[190953,468636],"ogroni":[403144]};

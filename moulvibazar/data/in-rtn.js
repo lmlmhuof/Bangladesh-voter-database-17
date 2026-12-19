@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:rtn"]={"rtna":[57046,109469,536354,1]};

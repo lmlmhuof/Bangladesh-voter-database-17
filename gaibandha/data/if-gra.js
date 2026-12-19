@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:gra"]={"grayel":[1131159],"gram":[1188442,588516,11300],"grabriyal":[1284387],"grariyal":[1285659]};

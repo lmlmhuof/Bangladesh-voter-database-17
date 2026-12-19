@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sma"]={"smaling":[85889,405167],"sma":[491169,7,847008],"smal":[508971,9,54,76]};

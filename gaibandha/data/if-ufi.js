@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ufi"]={"ufis":[500651],"ufil":[729153,564239],"ufir":[1068617,22006,25085,124396]};

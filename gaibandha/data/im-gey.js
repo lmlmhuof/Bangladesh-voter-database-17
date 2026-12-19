@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gey"]={"geyendili":[125143],"geyatunonesa":[1768031],"geyoton":[1772568,21,113],"geyotun":[1772712]};

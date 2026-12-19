@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:bji"]={"bjipori":[213219],"bjipari":[485794,350248,691858,71623,124971],"bjingohi":[1559010]};

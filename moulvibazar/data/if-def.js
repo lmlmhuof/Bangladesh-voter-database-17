@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:def"]={"defol":[582337,817321]};

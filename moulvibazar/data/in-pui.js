@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:pui"]={"puitu":[72816,1431726],"puitun":[383454],"puita":[957920,122283],"puin":[1253988],"puinota":[1543396]};

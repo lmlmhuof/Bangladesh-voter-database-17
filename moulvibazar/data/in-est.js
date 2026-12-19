@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:est"]={"estar":[189515,318288],"esterius":[490753],"esteka":[949684]};

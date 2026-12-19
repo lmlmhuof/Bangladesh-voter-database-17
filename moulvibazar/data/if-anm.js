@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:anm"]={"anmod":[111049],"anm":[531467,1874,1064575]};

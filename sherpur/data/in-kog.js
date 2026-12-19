@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:kog"]={"kogen":[465049,347255,18661],"kogendr":[526375,186732,139310]};

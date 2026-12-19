@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:ter"]={"tereja":[1092802,8430,5592,120,26887,136539,4551],"terejina":[1093738],"terestona":[1281030]};

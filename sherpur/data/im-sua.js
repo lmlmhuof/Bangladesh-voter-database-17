@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:sua"]={"sua":[376328,5772,1096,167,42305,500204],"suafiya":[1147855]};

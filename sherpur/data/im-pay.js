@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:pay"]={"payamoti":[508253,4,4,2,16,5532],"payomoti":[508455],"payen":[1084865]};

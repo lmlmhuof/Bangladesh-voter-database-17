@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:gog"]={"gogori":[9767],"gogora":[169431],"gogen":[465460],"gog":[563346],"gogon":[580904],"gogesbori":[604606,1248691],"gogoni":[915639],"gogesta":[1195935]};

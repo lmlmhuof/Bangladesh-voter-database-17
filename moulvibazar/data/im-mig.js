@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:mig"]={"migora":[32096],"migun":[107614,46663,516735,301746,117928],"migang":[511998,510]};

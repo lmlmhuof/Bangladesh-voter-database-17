@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:tid"]={"tidu":[309105,555972,199],"tid":[1000069]};

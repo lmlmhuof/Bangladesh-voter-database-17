@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:upu"]={"upur":[86294,397072,421988,1032670],"upu":[761283]};

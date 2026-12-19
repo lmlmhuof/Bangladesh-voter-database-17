@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:pto"]={"ptom":[188446,2,64],"ptomi":[1395980]};

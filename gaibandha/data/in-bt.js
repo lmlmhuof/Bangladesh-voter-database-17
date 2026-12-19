@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["n:bt"]={"bt":[1124323,418765]};

@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["f:ngl"]={"nglamin":[85458,10,1483218],"ngla":[490841],"nglal":[1532517]};

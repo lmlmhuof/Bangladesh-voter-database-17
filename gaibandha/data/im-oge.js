@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:oge"]={"oge":[1960472]};

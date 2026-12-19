@@ -1,0 +1,1 @@
+window.__idx=window.__idx||{};window.__idx["m:kto"]={"ktoyotun":[346573],"ktomila":[1362200]};
